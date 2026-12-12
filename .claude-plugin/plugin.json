@@ -1,0 +1,7 @@
+{
+  "name": "tdd-flow",
+  "version": "0.1.0",
+  "description": "Spec-driven TDD workflow: a mediator skill dispatches test-author, test-runner and implementer subagents (each with its own model) through RED -> GREEN -> human 'close'.",
+  "author": { "name": "hikdul" },
+  "keywords": ["tdd", "tdp", "subagents", "workflow"]
+}

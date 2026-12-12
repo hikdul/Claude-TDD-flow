@@ -1,0 +1,11 @@
+{
+  "name": "tdd-flow-marketplace",
+  "owner": { "name": "hikdul" },
+  "plugins": [
+    {
+      "name": "tdd-flow",
+      "source": "./",
+      "description": "Spec-driven TDD workflow with mediator + per-role subagents."
+    }
+  ]
+}
